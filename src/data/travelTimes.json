@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796294884221,
+  "updatedAt": 1796313474792,
   "routes": {
     "KMB:1A:outbound": {
       "regular": [
@@ -7116,7 +7116,7 @@
       "night": [
         6,
         4,
-        6,
+        4,
         2,
         6,
         3,
